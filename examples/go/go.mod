@@ -1,3 +1,3 @@
-module github.com/scoutingapi/booking-com-api/examples/go
+module github.com/stayingapi/booking-com-api/examples/go
 
 go 1.22
